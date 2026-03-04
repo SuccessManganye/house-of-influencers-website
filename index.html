@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>House of Influencers — Church</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          
+         <a class="brand-link" href="#home" aria-label="House of Influencers Home">
+          <img class="logo-img" src="logo.png" alt="House of Influencers logo">
+         </a>
+          <div class="titles">
+            <h1>House of Influencers</h1>
+            <p class="tag">8570 Ingwenya Street, Mamelodi Gardens</p>
+          </div>
+        </div>
+        <button class="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+        <nav class="site-nav" id="siteNav">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#schedule">Schedule</a>
+          <a href="#connect">Connect</a>
+
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="container hero-inner">
+          <div>
+          <h2 class="hero-title">Welcome to House of Influencers</h2>
+          <p class="hero-sub">A place to grow in faith, influence and purpose.</p>
+          <div class="hero-actions">
+
+          <a class="btn-primary" href="#schedule">Join Us This Sunday — 10:00</a>
+          <a class="btn-secondary" href="#connect">Contact Us</a>
+          </div>
+          </div>
+        <div class="hero-card">
+          <h4 style="margin:0 0 .4rem">This Week</h4>
+          <p style="margin:0; color:var(--slate)">See the schedule below and plan your week with us.</p>
+          <p class="next-service" id="nextService"
+          style="margin-top:.8rem"></p>
+        
+        </div>
+        </div>
+      </section>
+
+      
+        <section id="about" class="section about reveal">
+
+
+        <div class="container">
+          <h3>About Us</h3>
+          <p>Led by <strong>Prophet L.S Legodi</strong> and <strong>Pastor M.T. Legodi</strong>, House of Influencers is a community-focused church committed to prayer, discipleship and outreach.</p>
+          <div class="mission">
+            <h4>Our Mission</h4>
+            <p>Influencing the community with the word of God and growing individuals for Christ</p>
+          </div>
+          <div class="leaders">
+            <div class="card">
+              <h4>Senior Pastors</h4>
+              <p class="name">Prophet L.S Legodi</p>
+            </div>
+            <div class="card">
+              <h4>Pastor</h4>
+              <p class="name">Pastor M.T. Legodi</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="schedule" class="section schedule reveal">
+        <div class="container">
+          <h3>Weekly Schedule</h3>
+          <div class="grid schedule-grid">
+            <div class="event" data-day="sun">
+              <h4>Sunday Service</h4>
+              <p>10:00 — In-person</p>
+            </div>
+            <div class="event" data-day="wed">
+              <h4>Youth (Online)</h4>
+              <p>Wednesday 18:00 — Online</p>
+            </div>
+            <div class="event" data-day="tue">
+              <h4>Discipleship Classes</h4>
+              <p>Tuesday 18:00</p>
+            </div>
+            <div class="event" data-day="thu">
+              <h4>Deliverance Service</h4>
+              <p>Thursday 18:00</p>
+            </div>
+          </div>
+          <p class="next-service" id="nextService"></p>
+        </div>
+      </section>
+
+      <section id="connect" class="section connect reveal">
+        <div class="container">
+          <h3>Connect</h3>
+          <p>Phone: <a href="tel:+27676264927">+27 676 264 927</a> / <a href="tel:+27695586271">+27 695 586 271</a></p>
+          <p>Email: <a href="mailto:houseofinfluencers1@gmail.com">houseofinfluencers1@gmail.com</a></p>
+          <p>Address: <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/8570+Ingwenya+Street+Mamelodi+Gardens">8570 Ingwenya Street, Mamelodi Gardens</a></p>
+          <p>Follow us: <a target="_blank" rel="noopener" href="https://www.instagram.com/houseofinfluencers_85.70?igsh=d2k4a291ZXVsdWM3">Instagram</a> • <a target="_blank" rel="noopener" href="https://www.facebook.com/profile.php?id=100076350110939">Facebook</a></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> House of Influencers — All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
